@@ -1,0 +1,109 @@
+.topbar {
+  background-color: $secondary;
+  color: $topbar-fg;
+  font-size: 13px;
+  line-height: 20px;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+
+  @include respond-below(lg) {
+    display: none;
+  }
+}
+
+.inner {
+  width: 100%;
+  max-width: calc(1366px + 80px);
+  margin: 0 auto;
+  padding: 10px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 28px;
+
+  @include respond-below(sm) {
+    padding: 10px 16px;
+  }
+}
+
+.side {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+}
+
+.sideRight {
+  gap: 8px 18px;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: $topbar-fg;
+  text-decoration: none;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $white;
+  }
+}
+
+.wideOnly {
+  @include respond-below(xl) {
+    display: none;
+  }
+}
+
+.highlight {
+  color: $gold-light;
+
+  &:hover {
+    color: $gold-light;
+  }
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.divider {
+  color: rgba(217, 219, 229, 0.35);
+}
+
+.langs {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.langWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.langSlash {
+  color: rgba(217, 219, 229, 0.45);
+  font-size: 12px;
+}
+
+.langBtn {
+  color: $topbar-fg;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  padding: 0 2px;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $white;
+  }
+}
+
+.langActive {
+  color: $white;
+  font-weight: 600;
+}

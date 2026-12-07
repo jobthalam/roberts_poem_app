@@ -1,0 +1,74 @@
+.amenities {
+  background-color: $secondary;
+  color: $white;
+  padding: 110px 0;
+
+  @include respond-below(lg) {
+    padding: 80px 0;
+  }
+}
+
+.wrap {
+  width: 100%;
+  max-width: calc(1366px + 80px);
+  margin: 0 auto;
+  padding: 0 40px;
+
+  @include respond-below(sm) {
+    padding: 0 16px;
+  }
+}
+
+.head {
+  max-width: 680px;
+  margin: 0 auto 64px;
+  text-align: center;
+
+  @include respond-below(sm) {
+    margin-bottom: 44px;
+  }
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: $amenities-gold;
+}
+
+.title {
+  margin: 18px 0 0;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 52px;
+  line-height: 1.1;
+  color: $white;
+
+  @include respond-below(lg) {
+    font-size: 36px;
+  }
+}
+
+.intro {
+  margin: 18px 0 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: $dark-text-muted;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background-color: $dark-border;
+  border: 1px solid $dark-border;
+
+  @include respond-below(lg) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include respond-below(sm) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

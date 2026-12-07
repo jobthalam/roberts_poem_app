@@ -1,0 +1,163 @@
+.rooms {
+  background-color: $surface-hover;
+  color: $foreground;
+  padding: 110px 0;
+
+  @include respond-below(lg) {
+    padding: 80px 0;
+  }
+}
+
+.wrap {
+  width: 100%;
+  max-width: calc(1366px + 80px);
+  margin: 0 auto;
+  padding: 0 40px;
+
+  @include respond-below(sm) {
+    padding: 0 16px;
+  }
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 52px;
+}
+
+.copy {
+  min-width: 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: $primary;
+}
+
+.eyebrowLine {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 1px;
+  background-color: $accent;
+}
+
+.title {
+  margin: 18px 0 0;
+  max-width: 620px;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 52px;
+  line-height: 1.1;
+  color: $foreground;
+
+  @include respond-below(lg) {
+    font-size: 36px;
+  }
+}
+
+.intro {
+  max-width: 560px;
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: $text-muted;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid $line-strong;
+  background: transparent;
+  color: $foreground;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color $transition-fast, background-color $transition-fast, color $transition-fast;
+
+  &:hover {
+    border-color: $foreground;
+  }
+}
+
+.pillCount {
+  font-size: 12px;
+  color: $text-muted;
+  transition: color $transition-fast;
+}
+
+.pillOn {
+  border-color: $secondary;
+  background-color: $secondary;
+  color: $white;
+
+  &:hover {
+    border-color: $secondary;
+  }
+
+  .pillCount {
+    color: $dark-text-muted;
+  }
+}
+
+.allBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 22px;
+  border: 1px solid $foreground;
+  background: transparent;
+  color: $foreground;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color $transition-fast, color $transition-fast;
+
+  &:hover {
+    background-color: $foreground;
+    color: $background;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.side {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 28px;
+}

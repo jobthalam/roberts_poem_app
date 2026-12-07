@@ -1,0 +1,247 @@
+.intro {
+  background-color: $background;
+  color: $foreground;
+  padding: 110px 0;
+
+  @include respond-below(lg) {
+    padding: 80px 0;
+  }
+}
+
+.grid {
+  width: 100%;
+  max-width: calc(1366px + 80px);
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+  gap: 64px;
+  align-items: center;
+
+  @include respond-below(sm) {
+    padding: 0 16px;
+    gap: 40px;
+  }
+}
+
+.textCol {
+  min-width: 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: $primary;
+}
+
+.eyebrowLine {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 1px;
+  background-color: $accent;
+}
+
+.lead {
+  margin: 26px 0 0;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 36px;
+  line-height: 1.35;
+  color: $foreground;
+
+  @include respond-below(lg) {
+    font-size: 26px;
+  }
+}
+
+.body {
+  margin: 26px 0 0;
+  max-width: 560px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: $text-muted;
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 34px;
+  margin-top: 40px;
+}
+
+.storyLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 4px;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  color: $foreground;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-size $transition-default, color $transition-fast;
+
+  &:hover {
+    background-size: 35% 1px;
+    color: $foreground;
+  }
+}
+
+.person {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: $text-muted;
+}
+
+.avatar {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: $surface-hover;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.personText {
+  display: flex;
+  flex-direction: column;
+
+  b {
+    font-size: 14px;
+    font-weight: 600;
+    color: $foreground;
+  }
+}
+
+.mediaCol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.tallWrap {
+  position: relative;
+}
+
+.photoBox {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+
+  &:hover .photoImg {
+    transform: scale(1.04);
+  }
+
+  &:hover .caption {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tallPhoto {
+  height: 520px;
+  background-color: $text-muted;
+
+  @include respond-below(sm) {
+    height: 380px;
+  }
+}
+
+.smallPhoto {
+  height: 300px;
+  background-color: $line-strong;
+
+  @include respond-below(sm) {
+    height: 200px;
+  }
+}
+
+.photoImg {
+  object-fit: cover;
+  transition: transform $transition-slow;
+}
+
+.caption {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 3;
+  padding: 8px 12px;
+  background-color: rgba(247, 245, 240, 0.95);
+  color: $foreground;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity $transition-slow, transform $transition-slow;
+}
+
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 80px;
+
+  @include respond-below(sm) {
+    padding-top: 48px;
+  }
+}
+
+.award {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 24px;
+  background-color: $blush-tint;
+  color: $primary;
+
+  @include respond-below(sm) {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px;
+  }
+}
+
+.awardIcon {
+  flex-shrink: 0;
+}
+
+.awardTitle {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: $foreground;
+}
+
+.awardText {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: $text-muted;
+}

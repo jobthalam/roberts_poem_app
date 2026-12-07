@@ -1,0 +1,100 @@
+.item {
+  position: relative;
+  padding: 34px 30px 30px;
+  background-color: $secondary;
+  cursor: default;
+  transition: background-color $transition-slow;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    height: 2px;
+    background-color: $amenities-gold;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.6s ease-out;
+  }
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+
+    &::before {
+      transform: scaleX(1);
+    }
+
+    .iconBox {
+      border-color: $amenities-gold;
+      background-color: $amenities-gold;
+      color: $secondary;
+    }
+
+    .num {
+      color: $amenities-gold;
+    }
+
+    .extra {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @include respond-below(sm) {
+    padding: 26px 22px 24px;
+  }
+}
+
+.iconBox {
+  display: inline-flex;
+  width: 56px;
+  height: 56px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(201, 163, 90, 0.45);
+  background-color: rgba(201, 163, 90, 0.08);
+  color: $amenities-gold;
+  transition: background-color 0.4s ease-out, border-color 0.4s ease-out, color 0.4s ease-out;
+}
+
+.num {
+  position: absolute;
+  right: 26px;
+  top: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  color: rgba(236, 235, 242, 0.62);
+  transition: color 0.4s;
+}
+
+.name {
+  margin: 20px 0 8px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: $white;
+}
+
+.text {
+  font-size: 14px;
+  line-height: 1.65;
+  color: $dark-text-muted;
+}
+
+.extra {
+  display: block;
+  margin-top: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: $amenities-gold;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.45s ease-out, transform 0.45s ease-out;
+}

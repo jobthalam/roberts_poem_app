@@ -1,0 +1,31 @@
+.btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: $z-header;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: $surface;
+  color: $foreground;
+  box-shadow: $shadow-md;
+  border: 1px solid $border;
+  cursor: pointer;
+  transition: transform $transition-fast, background-color $transition-fast, color $transition-fast;
+
+  &:hover {
+    transform: translateY(-2px);
+    background-color: $foreground;
+    color: $white;
+  }
+
+  @include respond-below(sm) {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}

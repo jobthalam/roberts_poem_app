@@ -1,0 +1,492 @@
+@keyframes heroWipe {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1.14);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes heroRise {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes heroPulse {
+  from {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  to {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes heroFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.slider {
+  position: relative;
+  z-index: 0;
+  display: grid;
+  min-height: 860px;
+  overflow: hidden;
+  background-color: $secondary;
+  color: $white;
+
+  @include respond-below(lg) {
+    min-height: 720px;
+  }
+
+  @include respond-below(sm) {
+    min-height: 660px;
+  }
+}
+
+.slide {
+  position: relative;
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+  padding: 120px 0 262px;
+  visibility: hidden;
+  z-index: 1;
+
+  @include respond-below(lg) {
+    padding-bottom: 236px;
+  }
+
+  @include respond-below(sm) {
+    padding: 96px 0 206px;
+  }
+}
+
+.isWas {
+  visibility: visible;
+  z-index: 1;
+}
+
+.isOn {
+  visibility: visible;
+  z-index: 2;
+}
+
+.isMoved .isOn {
+  animation: heroWipe 1.25s ease-in-out both;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.isOn .bg,
+.isWas .bg {
+  animation: heroZoom 11s ease-out both;
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  background-color: $secondary;
+}
+
+.img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(14, 16, 28, 0.72) 0%,
+      rgba(14, 16, 28, 0.38) 48%,
+      rgba(14, 16, 28, 0.06) 76%
+    ),
+    linear-gradient(0deg, rgba(14, 16, 28, 0.72) 0%, transparent 46%);
+
+  @include respond-below(sm) {
+    background: linear-gradient(
+      0deg,
+      rgba(14, 16, 28, 0.82) 0%,
+      rgba(14, 16, 28, 0.5) 55%,
+      rgba(14, 16, 28, 0.28) 100%
+    );
+  }
+}
+
+.wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: calc(1366px + 80px);
+  margin: 0 auto;
+  padding: 0 40px;
+
+  @include respond-below(sm) {
+    padding: 0 16px;
+  }
+}
+
+.copy {
+  position: relative;
+  z-index: 2;
+}
+
+.rise {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.isOn .rise {
+  animation: heroRise 1s ease-out both;
+}
+
+.isOn .rise1 {
+  animation-delay: 0.45s;
+}
+
+.isOn .rise2 {
+  animation-delay: 0.6s;
+}
+
+.isOn .rise3 {
+  animation-delay: 0.75s;
+}
+
+.isOn .rise4 {
+  animation-delay: 0.9s;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: $white;
+}
+
+.eyebrowLine {
+  flex: 0 0 auto;
+  width: 36px;
+  height: 1px;
+  background-color: $white;
+}
+
+.title {
+  margin: 22px 0 0;
+  max-width: 900px;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 76px;
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  color: $white;
+
+  em {
+    font-style: normal;
+    color: $gold-light;
+  }
+
+  @include respond-below(lg) {
+    font-size: 44px;
+  }
+
+  @include respond-below(sm) {
+    font-size: 36px;
+  }
+}
+
+.text {
+  margin: 24px 0 0;
+  max-width: 560px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: $hero-text;
+
+  @include respond-below(sm) {
+    font-size: 16px;
+  }
+}
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 30px;
+  margin-top: 36px;
+
+  @include respond-below(sm) {
+    gap: 14px 22px;
+    margin-top: 26px;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 0 28px;
+  background-color: $primary;
+  color: $white;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color $transition-fast;
+
+  &:hover {
+    background-color: $primary-hover;
+    color: $white;
+  }
+}
+
+.play {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: $white;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $gold-light;
+
+    .playCircle {
+      background-color: $white;
+      color: $secondary;
+    }
+  }
+}
+
+.playCircle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 50%;
+  transition: background-color $transition-fast, color $transition-fast;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 50%;
+    animation: heroPulse 2.6s ease-out infinite;
+  }
+
+  @include respond-below(sm) {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.link {
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  color: $white;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color $transition-fast, border-color $transition-fast;
+
+  &:hover {
+    border-color: $gold-light;
+    color: $gold-light;
+  }
+}
+
+.ui {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 128px;
+  z-index: 5;
+  pointer-events: none;
+
+  @include respond-below(sm) {
+    bottom: 116px;
+  }
+}
+
+.side {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 28px;
+  pointer-events: auto;
+}
+
+.count {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: var(--font-heading), Georgia, serif;
+  line-height: 1;
+  text-shadow: 0 1px 16px rgba(10, 12, 20, 0.3);
+
+  b,
+  span {
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.72);
+  }
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+}
+
+.arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: rgba(14, 16, 28, 0.12);
+  color: $white;
+  cursor: pointer;
+  transition: border-color $transition-fast, background-color $transition-fast, color $transition-fast;
+
+  &:hover {
+    border-color: $white;
+    background-color: $white;
+    color: $secondary;
+  }
+
+  @include respond-below(sm) {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 34px;
+  pointer-events: auto;
+
+  @include respond-below(sm) {
+    gap: 10px;
+    margin-top: 20px;
+  }
+}
+
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: rgba(255, 255, 255, 0.66);
+  text-align: left;
+  text-shadow: 0 1px 16px rgba(10, 12, 20, 0.3);
+  cursor: pointer;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $white;
+  }
+}
+
+.tabOn {
+  color: $white;
+}
+
+.track {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 2px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  background-color: $white;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.tabOn .fillRun {
+  animation: heroFill 7s linear both;
+}
+
+.isStill .tabOn .fillRun {
+  animation-play-state: paused;
+}
+
+.tabNum {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+}
+
+.tabLabel {
+  overflow: hidden;
+  width: 100%;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 21px;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  @include respond-below(lg) {
+    font-size: 17px;
+  }
+
+  @include respond-below(sm) {
+    font-size: 14px;
+  }
+}

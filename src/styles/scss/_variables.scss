@@ -1,0 +1,91 @@
+// Tidewell Beach Reference Palette
+$bg-alabaster: #F7F5F0;
+$soft-sand: #EEE9E1;
+$white: #FFFFFF;
+$dark-navy: #1E2235;
+$ink: #1A1A1A;
+$muted: #5E5A54;
+$terracotta: #A4452A;
+$terracotta-hover: #7C321D;
+$gold: #B08A3E;
+$gold-hover: #977431;
+$gold-light: #E8D3A8;
+$amenities-gold: #C9A35A;
+$topbar-fg: #D9DBE5;
+$hero-shade: #0E101C;
+$hero-text: #EDEEF3;
+$live-green: #5B8C6B;
+$check-green: #5B6B3A;
+$blush-tint: #F3E3DC;
+$tag-ink: #6E2B18;
+$line: #E2DCD2;
+$line-strong: #CFC8BC;
+
+// Z-index Layers
+$z-header: 100;
+$z-dropdown: 120;
+$z-modal: 1000;
+
+// Semantic Color Tokens (Light Theme Default)
+$primary: $terracotta;
+$primary-hover: $terracotta-hover;
+$secondary: $dark-navy;
+$accent: $gold;
+$accent-hover: $gold-hover;
+$background: $bg-alabaster;
+$foreground: $ink;
+$surface: $white;
+$surface-hover: $soft-sand;
+$border: $line;
+$text-muted: $muted;
+
+// Dark Theme Overrides
+$dark-primary: $terracotta;
+$dark-primary-hover: $terracotta-hover;
+$dark-secondary: $soft-sand;
+$dark-accent: $gold;
+$dark-background: $dark-navy;
+$dark-foreground: #ECEBF2;
+$dark-surface: #262B42;
+$dark-surface-hover: #303652;
+$dark-border: rgba(255, 255, 255, 0.14);
+$dark-text-muted: #C5C8D6;
+
+// Spacing System
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 1rem;
+$space-lg: 1.5rem;
+$space-xl: 2rem;
+$space-xxl: 4rem;
+$space-xxxl: 8rem;
+
+// Typography (Sizes)
+$text-xs: 0.75rem;
+$text-sm: 0.875rem;
+$text-base: 1rem;
+$text-lg: 1.125rem;
+$text-xl: 1.25rem;
+$text-2xl: 1.5rem;
+$text-3xl: 1.875rem;
+$text-4xl: 2.25rem;
+$text-5xl: 3rem;
+
+// Border Radius
+$radius-sm: 0.25rem;
+$radius-md: 0.5rem;
+$radius-lg: 1rem;
+$radius-xl: 1.5rem;
+$radius-full: 9999px;
+
+// Shadows
+$shadow-sm: 0 1px 2px 0 rgba(30, 34, 53, 0.06);
+$shadow-md: 0 4px 12px -2px rgba(30, 34, 53, 0.1);
+$shadow-lg: 0 24px 50px -20px rgba(30, 34, 53, 0.25);
+$shadow-xl: 0 24px 60px rgba(30, 34, 53, 0.16);
+$shadow-glow: 0 0 20px rgba(176, 138, 62, 0.35);
+
+// Transitions
+$transition-fast: 150ms ease-in-out;
+$transition-default: 300ms ease-in-out;
+$transition-slow: 500ms ease-in-out;

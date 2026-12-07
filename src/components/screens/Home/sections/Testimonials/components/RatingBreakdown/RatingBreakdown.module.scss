@@ -1,0 +1,115 @@
+.scoreCol {
+  min-width: 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: $primary;
+}
+
+.eyebrowLine {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 1px;
+  background-color: $accent;
+}
+
+.big {
+  margin-top: 22px;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 96px;
+  line-height: 0.9;
+  color: $foreground;
+
+  span {
+    margin-left: 8px;
+    font-size: 28px;
+    color: $text-muted;
+  }
+
+  @include respond-below(lg) {
+    font-size: 72px;
+  }
+}
+
+.stars {
+  display: flex;
+  gap: 6px;
+  margin-top: 16px;
+  color: $accent;
+}
+
+.based {
+  max-width: 420px;
+  margin: 16px 0 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: $text-muted;
+}
+
+.cats {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.catItem {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) 44px;
+  gap: 14px;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: default;
+
+  &:hover .bar i {
+    background-color: $accent;
+  }
+
+  b {
+    font-weight: 600;
+    text-align: right;
+  }
+}
+
+.bar {
+  position: relative;
+  height: 4px;
+  overflow: hidden;
+  background-color: $border;
+
+  i {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background-color: $secondary;
+    transition: background-color 0.4s;
+  }
+}
+
+.fill96 {
+  width: 96%;
+}
+
+.fill92 {
+  width: 92%;
+}
+
+.fill98 {
+  width: 98%;
+}
+
+.fill90 {
+  width: 90%;
+}

@@ -1,0 +1,88 @@
+.offers {
+  background-color: $surface-hover;
+  color: $foreground;
+  padding: 110px 0;
+
+  @include respond-below(lg) {
+    padding: 80px 0;
+  }
+}
+
+.wrap {
+  width: 100%;
+  max-width: calc(1366px + 80px);
+  margin: 0 auto;
+  padding: 0 40px;
+
+  @include respond-below(sm) {
+    padding: 0 16px;
+  }
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 52px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: $primary;
+}
+
+.eyebrowLine {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 1px;
+  background-color: $accent;
+}
+
+.title {
+  margin: 18px 0 0;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 52px;
+  line-height: 1.1;
+  color: $foreground;
+
+  @include respond-below(lg) {
+    font-size: 36px;
+  }
+}
+
+.allBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border: 1px solid $foreground;
+  background: transparent;
+  color: $foreground;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color $transition-fast, color $transition-fast;
+
+  &:hover {
+    background-color: $foreground;
+    color: $background;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}

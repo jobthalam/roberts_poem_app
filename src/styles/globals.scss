@@ -1,0 +1,97 @@
+@use "./scss/variables" as *;
+
+:root {
+  --primary: #{$primary};
+  --primary-hover: #{$primary-hover};
+  --secondary: #{$secondary};
+  --accent: #{$accent};
+  --accent-hover: #{$accent-hover};
+  --background: #{$background};
+  --foreground: #{$foreground};
+  --surface: #{$surface};
+  --surface-hover: #{$surface-hover};
+  --border: #{$border};
+  --text-muted: #{$text-muted};
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #{$dark-primary};
+    --primary-hover: #{$dark-primary-hover};
+    --secondary: #{$dark-secondary};
+    --accent: #{$dark-accent};
+    --background: #{$dark-background};
+    --foreground: #{$dark-foreground};
+    --surface: #{$dark-surface};
+    --surface-hover: #{$dark-surface-hover};
+    --border: #{$dark-border};
+    --text-muted: #{$dark-text-muted};
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  max-width: 100vw;
+  overflow-x: hidden;
+  height: 100%;
+}
+
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: $text-base;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color $transition-default, color $transition-default;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--foreground);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $space-md;
+}

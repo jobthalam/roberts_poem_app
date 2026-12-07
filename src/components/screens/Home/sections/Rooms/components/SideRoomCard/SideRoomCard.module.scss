@@ -1,0 +1,121 @@
+.card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  overflow: hidden;
+  background-color: $surface;
+  transition: box-shadow $transition-default;
+
+  &:hover {
+    box-shadow: 0 30px 60px -30px rgba(30, 34, 53, 0.28);
+
+    .img {
+      transform: scale(1.04);
+    }
+
+    .name {
+      color: $primary;
+    }
+  }
+}
+
+.media {
+  position: relative;
+  min-height: 280px;
+  overflow: hidden;
+  background-color: $secondary;
+
+  @include respond-below(sm) {
+    min-height: 220px;
+  }
+}
+
+.img {
+  object-fit: cover;
+  transition: transform $transition-slow;
+}
+
+.viewChip {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  background-color: rgba(247, 245, 240, 0.95);
+  color: $foreground;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 26px 28px;
+
+  @include respond-below(sm) {
+    padding: 22px 20px;
+  }
+}
+
+.price {
+  font-size: 13px;
+  font-weight: 600;
+  color: $primary;
+}
+
+.name {
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 28px;
+  line-height: 1.1;
+  color: $foreground;
+  transition: color $transition-fast;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: $text-muted;
+}
+
+.meta {
+  font-size: 13px;
+  line-height: 1.5;
+  color: $foreground;
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 10px;
+  margin-top: auto;
+  padding-bottom: 4px;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  color: $foreground;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-size $transition-default, color $transition-fast;
+
+  &:hover {
+    background-size: 35% 1px;
+    color: $foreground;
+  }
+}

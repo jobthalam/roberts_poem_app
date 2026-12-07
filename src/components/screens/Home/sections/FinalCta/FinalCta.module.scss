@@ -1,0 +1,152 @@
+.cta {
+  background-color: $background;
+  padding: 0 20px;
+
+  @include respond-below(sm) {
+    padding: 0 12px;
+  }
+}
+
+.frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 640px;
+  padding: 80px 24px;
+  background-color: $secondary;
+  text-align: center;
+  overflow: hidden;
+
+  &:hover .img {
+    transform: scale(1.04);
+  }
+
+  @include respond-below(sm) {
+    padding: 64px 20px;
+  }
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.img {
+  object-fit: cover;
+  object-position: center;
+  transition: transform $transition-slow;
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: rgba(14, 16, 30, 0.45);
+  pointer-events: none;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  color: $white;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: $gold-light;
+}
+
+.title {
+  margin: 18px 0 0;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 60px;
+  line-height: 1.08;
+  color: $white;
+
+  @include respond-below(lg) {
+    font-size: 36px;
+  }
+}
+
+.text {
+  max-width: 520px;
+  margin: 22px auto 0;
+  font-size: 17px;
+  line-height: 1.7;
+  color: $hero-text;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.btnAccent,
+.btnLight {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 30px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color $transition-fast, color $transition-fast, border-color $transition-fast;
+}
+
+.btnAccent {
+  background-color: $primary;
+  color: $white;
+
+  &:hover {
+    background-color: $primary-hover;
+    color: $white;
+  }
+}
+
+.btnLight {
+  border: 1px solid $white;
+  background: transparent;
+  color: $white;
+
+  &:hover {
+    background-color: $white;
+    color: $secondary;
+  }
+}
+
+.perks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 28px;
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.5;
+  color: $hero-text;
+
+  li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+.checkIcon {
+  color: $gold-light;
+  flex-shrink: 0;
+}

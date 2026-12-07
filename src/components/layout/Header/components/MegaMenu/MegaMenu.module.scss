@@ -1,0 +1,257 @@
+@keyframes ddIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.panel {
+  position: absolute;
+  z-index: $z-dropdown;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  background-color: $surface;
+  border-top: 2px solid $primary;
+  box-shadow: $shadow-lg;
+  color: $foreground;
+  text-transform: none;
+  letter-spacing: 0;
+  animation: ddIn 0.24s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: $foreground;
+    text-decoration: none;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+}
+
+.panelList {
+  padding: 14px 0;
+  font-size: 15px;
+
+  a {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 7px 28px;
+  }
+}
+
+.sep {
+  margin: 8px 28px;
+  border-top: 1px solid $border;
+}
+
+.panelMega {
+  padding: 28px;
+}
+
+.panelFit {
+  left: 0;
+  width: max-content;
+  max-width: min(980px, calc(100vw - 32px));
+}
+
+.panelWide {
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1366px, calc(100vw - 32px));
+  padding: 36px 40px 40px;
+  animation: ddInWide 0.24s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@keyframes ddInWide {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 6px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.demosHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $primary;
+}
+
+.demosTitle {
+  margin-top: 6px;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+.allLink {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $primary;
+}
+
+.demosGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 24px;
+  max-height: calc(100vh - 260px);
+  overflow: auto;
+}
+
+.demoCard {
+  display: block;
+}
+
+.shot {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  background-color: $surface-hover;
+  overflow: hidden;
+}
+
+.imgCover {
+  object-fit: cover;
+  transition: transform $transition-slow;
+}
+
+.demoCard:hover .imgCover,
+.cardItem:hover .imgCover,
+.feature:hover .imgCover {
+  transform: scale(1.04);
+}
+
+.demoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.demoTitle {
+  display: block;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+.desc {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: $text-muted;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: $surface-hover;
+  color: $foreground;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.badgeStrong {
+  background-color: $primary;
+  color: $white;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.cardItem {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.thumb {
+  flex: 0 0 76px;
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+  background-color: $surface-hover;
+}
+
+.cardTitle {
+  display: block;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.columnsWrap {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(160px, 1fr)) 220px;
+  gap: 28px;
+  align-items: start;
+}
+
+.colHead {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $primary;
+}
+
+.colList a {
+  display: block;
+  padding: 7px 0;
+  font-size: 15px;
+}
+
+.feature {
+  display: block;
+}
+
+.featureImg {
+  position: relative;
+  height: 140px;
+  overflow: hidden;
+  background-color: $surface-hover;
+}
+
+.featureTitle {
+  display: block;
+  margin-top: 12px;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 17px;
+  line-height: 1.2;
+}

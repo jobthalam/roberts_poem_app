@@ -1,0 +1,45 @@
+
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: $radius-lg;
+  padding: $space-xl;
+  transition: all $transition-default;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-lg;
+    border-color: var(--primary);
+  }
+}
+
+.iconContainer {
+  width: 48px;
+  height: 48px;
+  border-radius: $radius-md;
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: $space-lg;
+  font-size: $text-2xl;
+  font-weight: bold;
+}
+
+.title {
+  font-size: $text-xl;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: $space-sm;
+}
+
+.description {
+  color: var(--text-muted);
+  line-height: 1.5;
+  font-size: $text-base;
+}
