@@ -16,7 +16,7 @@ export default function Footer() {
     <footer id="contact" className={styles.footer}>
       <div className={styles.wrap}>
         <div className={styles.cols}>
-          <div className={styles.col}>
+          <div className={styles.col} data-aos="fade-up">
             <Link href="/" className={styles.logo}>
               <Image
                 src={FOOTER_BRAND.logo}
@@ -29,7 +29,7 @@ export default function Footer() {
             <p className={styles.about}>{FOOTER_BRAND.description}</p>
           </div>
 
-          <div className={styles.col}>
+          <div className={styles.col} data-aos="fade-up" data-aos-delay="100">
             <h3 className={styles.head}>{FOOTER_CONTACT.heading}</h3>
             <ul className={styles.contact}>
               <li className={styles.address}>{FOOTER_CONTACT.address}</li>
@@ -56,7 +56,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className={styles.col}>
+          <div className={styles.col} data-aos="fade-up" data-aos-delay="200">
             <h3 className={styles.head}>{FOOTER_EXPLORE.heading}</h3>
             <ul className={styles.links}>
               {FOOTER_EXPLORE.links.map((link) => (
@@ -67,7 +67,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className={styles.col}>
+          <div className={styles.col} data-aos="fade-up" data-aos-delay="300">
             <h3 className={styles.head}>{FOOTER_NEWSLETTER.heading}</h3>
             <NewsletterForm />
           </div>

@@ -10,19 +10,70 @@ import DesktopNav from "@/components/layout/Header/components/DesktopNav/Desktop
 import MobileDrawer from "@/components/layout/Header/components/MobileDrawer/MobileDrawer";
 
 export default function Header() {
-  const [isStuck, setIsStuck] = useState(false);
+  const [scrollState, setScrollState] = useState({
+    isStuck: false,
+    isFloating: false,
+    isHidden: false,
+  });
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const closeTimerRef = useRef(null);
+  const lastScrollYRef = useRef(0);
+  const topbarRef = useRef(null);
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsStuck(window.scrollY > 40);
+      const currentY = Math.max(window.scrollY, 0);
+      const topbarHeight = topbarRef.current ? topbarRef.current.offsetHeight : 0;
+      const hideThreshold = topbarHeight + 100;
+      const delta = currentY - lastScrollYRef.current;
+
+      if (currentY <= topbarHeight) {
+        lastScrollYRef.current = currentY;
+        setScrollState({
+          isStuck: false,
+          isFloating: false,
+          isHidden: false,
+        });
+        return;
+      }
+
+      if (Math.abs(delta) > 6) {
+        lastScrollYRef.current = currentY;
+      }
+
+      setScrollState((prev) => {
+        const nextFloating = currentY > hideThreshold ? true : prev.isFloating;
+        let nextHidden = prev.isHidden;
+
+        if (activeDropdown || mobileOpen) {
+          nextHidden = false;
+        } else if (currentY > hideThreshold && delta > 6) {
+          nextHidden = true;
+        } else if (delta < -6) {
+          nextHidden = false;
+        }
+
+        if (
+          prev.isStuck === true &&
+          prev.isFloating === nextFloating &&
+          prev.isHidden === nextHidden
+        ) {
+          return prev;
+        }
+
+        return {
+          isStuck: true,
+          isFloating: nextFloating,
+          isHidden: nextHidden,
+        };
+      });
     };
+
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [activeDropdown, mobileOpen]);
 
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -56,12 +107,25 @@ export default function Header() {
     }, 120);
   };
 
+  const isHeaderHidden = scrollState.isHidden && !activeDropdown && !mobileOpen;
+
   return (
     <div className={styles.wrapper}>
-      <Topbar />
+      <div ref={topbarRef}>
+        <Topbar />
+      </div>
 
-      <header className={`${styles.header} ${isStuck ? styles.stuck : ""}`}>
-        <div className={styles.inner}>
+      <div
+        className={`${styles.headerSlot} ${
+          scrollState.isFloating ? styles.floatingSlot : ""
+        }`}
+      >
+        <header
+          className={`${styles.header} ${scrollState.isStuck ? styles.stuck : ""} ${
+            scrollState.isFloating ? styles.floating : ""
+          } ${isHeaderHidden ? styles.hidden : ""}`}
+        >
+          <div className={styles.inner}>
           <BrandLogo />
 
           <DesktopNav
@@ -103,7 +167,8 @@ export default function Header() {
             </button>
           </div>
         </div>
-      </header>
+        </header>
+      </div>
 
       <MobileDrawer isOpen={mobileOpen} onClose={() => setMobileOpen(false)} />
     </div>

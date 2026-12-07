@@ -1,0 +1,87 @@
+.preloader {
+  @include flexCenter;
+  position: fixed;
+  inset: 0;
+  z-index: $z-modal;
+  background-color: $background;
+  padding: $space-lg;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity $transition-slow, visibility $transition-slow;
+}
+
+.exiting {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  .inner {
+    transform: translateY(-6px) scale(0.98);
+    transition: transform $transition-slow;
+  }
+}
+
+.inner {
+  @include flexCenter;
+  flex-direction: column;
+  gap: $space-lg;
+  transition: transform $transition-slow;
+}
+
+.logoWrap {
+  @include flexCenter;
+  animation: logoReveal $transition-slow forwards;
+}
+
+.logoImg {
+  display: block;
+  height: 120px;
+  width: auto;
+  object-fit: contain;
+
+  @include respond-below(sm) {
+    height: 92px;
+  }
+}
+
+.progressTrack {
+  width: 140px;
+  height: 2px;
+  background-color: $line;
+  border-radius: $radius-full;
+  overflow: hidden;
+
+  @include respond-below(sm) {
+    width: 112px;
+  }
+}
+
+.progressBar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, $accent 0%, $primary 100%);
+  border-radius: $radius-full;
+  transform-origin: left center;
+  animation: progressFill 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes logoReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes progressFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

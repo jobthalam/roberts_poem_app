@@ -3,9 +3,9 @@ import Link from "next/link";
 import styles from "./SideRoomCard.module.scss";
 import RoomIcon from "@/components/screens/Home/sections/Rooms/components/RoomIcon/RoomIcon";
 
-export default function SideRoomCard({ room }) {
+export default function SideRoomCard({ room, aosDelay = 140 }) {
   return (
-    <article className={styles.card}>
+    <article className={styles.card} data-aos="fade-up" data-aos-delay={aosDelay}>
       <div className={styles.media}>
         <Image
           src={room.image}

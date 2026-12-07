@@ -5,7 +5,12 @@ import HeroIcon from "@/components/screens/Home/sections/Hero/components/HeroIco
 export default function TodayBar() {
   return (
     <div className={styles.wrap}>
-      <div className={styles.today} aria-label={TODAY_AT_LAGOON.title}>
+      <div
+        className={styles.today}
+        aria-label={TODAY_AT_LAGOON.title}
+        data-aos="fade-up"
+        data-aos-delay="120"
+      >
         <div className={styles.title}>
           <span className={styles.liveDot} aria-hidden="true" />
           <span>{TODAY_AT_LAGOON.title}</span>

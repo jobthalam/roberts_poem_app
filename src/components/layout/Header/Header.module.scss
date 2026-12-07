@@ -3,14 +3,40 @@
   z-index: $z-header;
 }
 
+.headerSlot {
+  position: relative;
+}
+
+.floatingSlot {
+  height: 99px;
+
+  @include respond-below(sm) {
+    height: 75px;
+  }
+}
+
 .header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: $z-header;
+  width: 100%;
   background-color: $background;
   color: $foreground;
   border-bottom: 1px solid rgba(26, 26, 26, 0.12);
   font-family: var(--font-body), system-ui, sans-serif;
+  transition: transform $transition-default, box-shadow $transition-default;
+}
+
+.floating {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  box-shadow: $shadow-md;
+}
+
+.hidden {
+  transform: translateY(-100%);
+  box-shadow: none;
 }
 
 .inner {
@@ -34,8 +60,8 @@
 }
 
 .stuck .inner {
-  padding-top: 6px;
-  padding-bottom: 6px;
+  padding-top: 8px;
+  padding-bottom: 8px;
 
   @include respond-below(sm) {
     padding-top: 6px;

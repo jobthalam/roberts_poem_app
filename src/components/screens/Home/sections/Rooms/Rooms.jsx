@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import AOS from "aos";
 import styles from "./Rooms.module.scss";
 import { ROOM_FILTERS, ROOMS_DATA, ROOMS_HEADER } from "@/constants/rooms";
 import FeaturedRoomCard from "@/components/screens/Home/sections/Rooms/components/FeaturedRoomCard/FeaturedRoomCard";
@@ -9,6 +10,10 @@ import SideRoomCard from "@/components/screens/Home/sections/Rooms/components/Si
 
 export default function Rooms() {
   const [activeFilter, setActiveFilter] = useState("all");
+
+  useEffect(() => {
+    AOS.refresh();
+  }, [activeFilter]);
 
   const filteredRooms =
     activeFilter === "all"
@@ -21,7 +26,7 @@ export default function Rooms() {
   return (
     <section id="rooms" className={styles.rooms} aria-label="Rooms & Villas">
       <div className={styles.wrap}>
-        <div className={styles.head}>
+        <div className={styles.head} data-aos="fade-up">
           <div className={styles.copy}>
             <div className={styles.eyebrow}>
               <span className={styles.eyebrowLine} aria-hidden="true" />
@@ -61,8 +66,8 @@ export default function Rooms() {
 
           {sideRooms.length > 0 && (
             <div className={styles.side}>
-              {sideRooms.map((room) => (
-                <SideRoomCard key={room.id} room={room} />
+              {sideRooms.map((room, idx) => (
+                <SideRoomCard key={room.id} room={room} aosDelay={140 + idx * 100} />
               ))}
             </div>
           )}

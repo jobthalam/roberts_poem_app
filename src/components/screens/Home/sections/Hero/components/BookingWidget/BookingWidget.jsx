@@ -36,7 +36,7 @@ export default function BookingWidget() {
 
   return (
     <div id="booking" className={styles.wrap}>
-      <div className={styles.booking}>
+      <div className={styles.booking} data-aos="fade-up" data-aos-duration="800">
         <div className={styles.tabs} role="tablist" aria-label="Booking type">
           {BOOKING_MODES.map((mode) => {
             const isSelected = mode.id === activeModeId;

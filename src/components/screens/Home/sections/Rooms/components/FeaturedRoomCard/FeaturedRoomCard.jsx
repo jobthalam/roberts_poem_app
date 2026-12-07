@@ -5,7 +5,7 @@ import RoomIcon from "@/components/screens/Home/sections/Rooms/components/RoomIc
 
 export default function FeaturedRoomCard({ room }) {
   return (
-    <article className={styles.card}>
+    <article className={styles.card} data-aos="fade-up" data-aos-delay="80">
       <div className={styles.media}>
         <Image
           src={room.image}

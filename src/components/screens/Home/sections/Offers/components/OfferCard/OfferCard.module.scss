@@ -2,6 +2,7 @@
   position: relative;
   display: flex;
   flex-direction: column;
+  width: 100%;
   overflow: hidden;
   background-color: $surface;
   transition: transform $transition-default, box-shadow $transition-default;

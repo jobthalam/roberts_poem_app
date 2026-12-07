@@ -9,7 +9,7 @@ export default function Intro() {
   return (
     <section id="intro" className={styles.intro} aria-label="Welcome to Robert’s Poem">
       <div className={styles.grid}>
-        <div className={styles.textCol}>
+        <div className={styles.textCol} data-aos="fade-up">
           <div className={styles.eyebrow}>
             <span className={styles.eyebrowLine} aria-hidden="true" />
             <span>{INTRO_DATA.eyebrow}</span>
@@ -53,7 +53,7 @@ export default function Intro() {
         </div>
 
         <div className={styles.mediaCol}>
-          <div className={styles.tallWrap}>
+          <div className={styles.tallWrap} data-aos="fade-up" data-aos-delay="120">
             <div className={`${styles.photoBox} ${styles.tallPhoto}`}>
               <Image
                 src={INTRO_DATA.tallPhoto.src}
@@ -66,7 +66,7 @@ export default function Intro() {
             <SpinningBadge text={INTRO_DATA.badgeText} />
           </div>
 
-          <div className={styles.rightCol}>
+          <div className={styles.rightCol} data-aos="fade-up" data-aos-delay="220">
             <div className={`${styles.photoBox} ${styles.smallPhoto}`}>
               <Image
                 src={INTRO_DATA.smallPhoto.src}

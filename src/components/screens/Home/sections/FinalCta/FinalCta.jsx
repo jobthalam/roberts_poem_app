@@ -6,7 +6,7 @@ import { FINAL_CTA_DATA } from "@/constants/finalCta";
 export default function FinalCta() {
   return (
     <section id="book-direct" className={styles.cta} aria-label="Book direct">
-      <div className={styles.frame}>
+      <div className={styles.frame} data-aos="fade-up">
         <div className={styles.media}>
           <Image
             src={FINAL_CTA_DATA.image}
@@ -16,7 +16,7 @@ export default function FinalCta() {
           <div className={styles.shade} aria-hidden="true" />
         </div>
 
-        <div className={styles.content}>
+        <div className={styles.content} data-aos="fade-up" data-aos-delay="120">
           <div className={styles.eyebrow}>{FINAL_CTA_DATA.eyebrow}</div>
           <h2 className={styles.title}>{FINAL_CTA_DATA.title}</h2>
           <p className={styles.text}>{FINAL_CTA_DATA.text}</p>
