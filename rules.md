@@ -388,7 +388,7 @@ when required.
 # Performance
 
 - Lazy load heavy components.
-- Optimize images using next/image.
+- Use `react-bootstrap/Image` for all images.
 - Avoid unnecessary re-renders.
 - Keep components focused.
 

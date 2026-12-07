@@ -7,19 +7,30 @@ import {
   BOOKING_HELP,
   BOOKING_MODES,
 } from "@/constants/hero";
+import { formatDateDDMMYYYY } from "@/constants/site";
 import HeroIcon from "@/components/screens/Home/sections/Hero/components/HeroIcon/HeroIcon";
 
 export default function BookingWidget() {
   const [activeModeId, setActiveModeId] = useState(BOOKING_MODES[0].id);
+  const [dates, setDates] = useState({
+    checkIn: "2026-12-14",
+    checkOut: "2026-12-18",
+    tableDate: "2026-12-14",
+    spaDate: "2026-12-14",
+  });
   const [statusMessage, setStatusMessage] = useState("");
 
   const activeMode =
     BOOKING_MODES.find((m) => m.id === activeModeId) || BOOKING_MODES[0];
 
+  const handleDateChange = (id, val) => {
+    setDates((prev) => ({ ...prev, [id]: val }));
+  };
+
   const handleSubmit = (e) => {
     e.preventDefault();
     setStatusMessage(
-      `Checking ${activeMode.label.toLowerCase()} availability — our reception team will confirm shortly.`
+      `Checking ${activeMode.label.toLowerCase()} availability — our reception team will confirm shortly (IST).`
     );
   };
 
@@ -54,12 +65,19 @@ export default function BookingWidget() {
               <span className={styles.control}>
                 <HeroIcon name={field.icon} size={20} />
                 {field.type === "date" ? (
-                  <input
-                    id={field.id}
-                    name={field.name}
-                    type="date"
-                    defaultValue={field.defaultValue}
-                  />
+                  <span className={styles.dateWrap}>
+                    <span className={styles.dateText}>
+                      {formatDateDDMMYYYY(dates[field.id] || field.defaultValue)}
+                    </span>
+                    <input
+                      id={field.id}
+                      name={field.name}
+                      type="date"
+                      value={dates[field.id] || field.defaultValue}
+                      onChange={(e) => handleDateChange(field.id, e.target.value)}
+                      className={styles.dateInput}
+                    />
+                  </span>
                 ) : (
                   <select id={field.id} name={field.name}>
                     {field.options.map((opt) => (

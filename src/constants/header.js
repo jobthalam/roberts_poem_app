@@ -1,19 +1,21 @@
+import { SITE_INFO } from "@/constants/site";
+
 export const TOPBAR_DATA = {
-  address: "27 Coral Bay Road, Lagoon Point, FL 33040",
+  address: SITE_INFO.address,
   phoneLabel: "Reception 24h:",
-  phone: "+1 (305) 555-0142",
-  phoneHref: "tel:+13055550142",
-  sunset: "Sunset tonight 18:42",
-  email: "stay@tidewell.example",
-  emailHref: "mailto:stay@tidewell.example",
-  languages: ["EN", "FR", "DE"],
+  phone: SITE_INFO.phone,
+  phoneHref: SITE_INFO.phoneHref,
+  sunset: `Sunset tonight ${SITE_INFO.sunsetTime}`,
+  email: SITE_INFO.email,
+  emailHref: SITE_INFO.emailHref,
+  languages: SITE_INFO.languages,
 };
 
 export const BRAND_DATA = {
-  name: "Robert’s Poem",
-  subtitle: "Resort by the Beach",
+  name: SITE_INFO.brandName,
+  subtitle: SITE_INFO.tagline,
   logo: "/images/roberts-poem-logo.png",
-  alt: "Robert’s Poem – Resort by the Beach",
+  alt: SITE_INFO.fullName,
   href: "/",
 };
 
@@ -48,16 +50,16 @@ export const NAV_ITEMS = [
         links: [
           { label: "Reef snorkelling", href: "#experiences" },
           { label: "Sunset sail", href: "#experiences" },
-          { label: "Mangrove kayak", href: "#experiences" },
+          { label: "Backwater kayak", href: "#experiences" },
         ],
       },
       {
-        heading: "In town",
+        heading: "Local trail",
         href: "#experiences",
         links: [
-          { label: "Walking tours", href: "#experiences" },
-          { label: "Markets", href: "#experiences" },
-          { label: "Museums", href: "#experiences" },
+          { label: "Heritage walks", href: "#experiences" },
+          { label: "Spice & fish markets", href: "#experiences" },
+          { label: "Coastal temples", href: "#experiences" },
         ],
       },
     ],

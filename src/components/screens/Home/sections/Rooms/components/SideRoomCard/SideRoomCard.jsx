@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "react-bootstrap/Image";
 import Link from "next/link";
 import styles from "./SideRoomCard.module.scss";
 import RoomIcon from "@/components/screens/Home/sections/Rooms/components/RoomIcon/RoomIcon";
@@ -10,8 +10,6 @@ export default function SideRoomCard({ room }) {
         <Image
           src={room.image}
           alt={room.alt}
-          fill
-          sizes="(max-width: 991px) 100vw, 320px"
           className={styles.img}
         />
         <span className={styles.viewChip}>

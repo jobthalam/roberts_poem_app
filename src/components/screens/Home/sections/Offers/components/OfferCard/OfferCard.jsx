@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "react-bootstrap/Image";
 import Link from "next/link";
 import styles from "./OfferCard.module.scss";
 
@@ -11,8 +11,6 @@ export default function OfferCard({ offer }) {
         <Image
           src={offer.image}
           alt={offer.alt}
-          fill
-          sizes="(max-width: 991px) 100vw, 440px"
           className={styles.img}
         />
         <span className={styles.save}>{offer.badge}</span>

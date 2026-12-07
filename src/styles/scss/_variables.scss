@@ -1,25 +1,25 @@
-// Tidewell Beach Reference Palette
-$bg-alabaster: #F7F5F0;
-$soft-sand: #EEE9E1;
-$white: #FFFFFF;
-$dark-navy: #1E2235;
-$ink: #1A1A1A;
-$muted: #5E5A54;
-$terracotta: #A4452A;
-$terracotta-hover: #7C321D;
-$gold: #B08A3E;
-$gold-hover: #977431;
-$gold-light: #E8D3A8;
-$amenities-gold: #C9A35A;
-$topbar-fg: #D9DBE5;
-$hero-shade: #0E101C;
-$hero-text: #EDEEF3;
-$live-green: #5B8C6B;
-$check-green: #5B6B3A;
-$blush-tint: #F3E3DC;
-$tag-ink: #6E2B18;
-$line: #E2DCD2;
-$line-strong: #CFC8BC;
+// Robert's Poem — Hybrid Luxury Tropical Palette
+$ivory-bg: #faf7f0;
+$soft-sand: #f1eadf;
+$white: #ffffff;
+$ocean-night: #12262e;
+$charcoal-ink: #1c2023;
+$muted-slate: #5a6266;
+$ocean-teal: #0f5e6e;
+$ocean-teal-hover: #0a4652;
+$antique-gold: #c69a3d;
+$antique-gold-hover: #a67e2b;
+$gold-light: #ead18f;
+$amenities-gold: #c69a3d;
+$topbar-fg: #dce4e6;
+$hero-shade: #0b191f;
+$hero-text: #edf2f4;
+$live-green: #4f8a6b;
+$check-green: #3e6b52;
+$blush-tint: #e5f0f2;
+$tag-ink: #0b4652;
+$line: #e4ddd0;
+$line-strong: #ccc3b2;
 
 // Z-index Layers
 $z-header: 100;
@@ -27,29 +27,29 @@ $z-dropdown: 120;
 $z-modal: 1000;
 
 // Semantic Color Tokens (Light Theme Default)
-$primary: $terracotta;
-$primary-hover: $terracotta-hover;
-$secondary: $dark-navy;
-$accent: $gold;
-$accent-hover: $gold-hover;
-$background: $bg-alabaster;
-$foreground: $ink;
+$primary: $ocean-teal;
+$primary-hover: $ocean-teal-hover;
+$secondary: $ocean-night;
+$accent: $antique-gold;
+$accent-hover: $antique-gold-hover;
+$background: $ivory-bg;
+$foreground: $charcoal-ink;
 $surface: $white;
 $surface-hover: $soft-sand;
 $border: $line;
-$text-muted: $muted;
+$text-muted: $muted-slate;
 
 // Dark Theme Overrides
-$dark-primary: $terracotta;
-$dark-primary-hover: $terracotta-hover;
+$dark-primary: $ocean-teal;
+$dark-primary-hover: $ocean-teal-hover;
 $dark-secondary: $soft-sand;
-$dark-accent: $gold;
-$dark-background: $dark-navy;
-$dark-foreground: #ECEBF2;
-$dark-surface: #262B42;
-$dark-surface-hover: #303652;
+$dark-accent: $antique-gold;
+$dark-background: $ocean-night;
+$dark-foreground: #f4f1ea;
+$dark-surface: #1a333d;
+$dark-surface-hover: #23424e;
 $dark-border: rgba(255, 255, 255, 0.14);
-$dark-text-muted: #C5C8D6;
+$dark-text-muted: #b6c5c9;
 
 // Spacing System
 $space-xs: 0.25rem;
@@ -79,11 +79,11 @@ $radius-xl: 1.5rem;
 $radius-full: 9999px;
 
 // Shadows
-$shadow-sm: 0 1px 2px 0 rgba(30, 34, 53, 0.06);
-$shadow-md: 0 4px 12px -2px rgba(30, 34, 53, 0.1);
-$shadow-lg: 0 24px 50px -20px rgba(30, 34, 53, 0.25);
-$shadow-xl: 0 24px 60px rgba(30, 34, 53, 0.16);
-$shadow-glow: 0 0 20px rgba(176, 138, 62, 0.35);
+$shadow-sm: 0 1px 2px 0 rgba(18, 38, 46, 0.06);
+$shadow-md: 0 4px 12px -2px rgba(18, 38, 46, 0.1);
+$shadow-lg: 0 24px 50px -20px rgba(18, 38, 46, 0.25);
+$shadow-xl: 0 24px 60px rgba(18, 38, 46, 0.16);
+$shadow-glow: 0 0 20px rgba(198, 154, 61, 0.35);
 
 // Transitions
 $transition-fast: 150ms ease-in-out;

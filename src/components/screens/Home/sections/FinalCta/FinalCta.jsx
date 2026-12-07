@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "react-bootstrap/Image";
 import Link from "next/link";
 import styles from "./FinalCta.module.scss";
 import { FINAL_CTA_DATA } from "@/constants/finalCta";
@@ -11,8 +11,6 @@ export default function FinalCta() {
           <Image
             src={FINAL_CTA_DATA.image}
             alt={FINAL_CTA_DATA.alt}
-            fill
-            sizes="(max-width: 575px) 100vw, calc(100vw - 40px)"
             className={styles.img}
           />
           <div className={styles.shade} aria-hidden="true" />

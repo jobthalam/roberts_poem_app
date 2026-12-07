@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "react-bootstrap/Image";
 import styles from "./Testimonials.module.scss";
 import {
   TESTIMONIALS_LOGOS,

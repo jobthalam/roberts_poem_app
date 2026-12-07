@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "react-bootstrap/Image";
 import Link from "next/link";
 import styles from "./MegaMenu.module.scss";
 
@@ -24,9 +24,7 @@ export default function MegaMenu({ item, onClose }) {
                   <Image
                     src={demo.img}
                     alt={demo.title}
-                    fill
-                    sizes="(max-width: 1366px) 22vw, 300px"
-                    className={styles.imgCover}
+                    className={styles.imgFill}
                   />
                 </div>
                 <div className={styles.demoRow}>
@@ -124,9 +122,7 @@ export default function MegaMenu({ item, onClose }) {
               <Image
                 src={item.feature.img}
                 alt={item.feature.title}
-                fill
-                sizes="220px"
-                className={styles.imgCover}
+                className={styles.imgFill}
               />
             </div>
             <span className={styles.featureTitle}>{item.feature.title}</span>

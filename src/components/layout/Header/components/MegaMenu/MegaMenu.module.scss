@@ -142,9 +142,18 @@
   transition: transform $transition-slow;
 }
 
-.demoCard:hover .imgCover,
+.imgFill {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform $transition-slow;
+}
+
+.demoCard:hover .imgFill,
 .cardItem:hover .imgCover,
-.feature:hover .imgCover {
+.feature:hover .imgFill {
   transform: scale(1.04);
 }
 

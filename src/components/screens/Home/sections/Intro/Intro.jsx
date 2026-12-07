@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "react-bootstrap/Image";
 import Link from "next/link";
 import styles from "./Intro.module.scss";
 import { INTRO_DATA } from "@/constants/intro";
@@ -64,8 +64,6 @@ export default function Intro() {
               <Image
                 src={INTRO_DATA.tallPhoto.src}
                 alt={INTRO_DATA.tallPhoto.alt}
-                fill
-                sizes="(max-width: 991px) 50vw, 340px"
                 className={styles.photoImg}
               />
               <span className={styles.caption}>{INTRO_DATA.tallPhoto.caption}</span>
@@ -79,8 +77,6 @@ export default function Intro() {
               <Image
                 src={INTRO_DATA.smallPhoto.src}
                 alt={INTRO_DATA.smallPhoto.alt}
-                fill
-                sizes="(max-width: 991px) 50vw, 340px"
                 className={styles.photoImg}
               />
               <span className={styles.caption}>{INTRO_DATA.smallPhoto.caption}</span>

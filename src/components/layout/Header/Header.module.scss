@@ -20,7 +20,7 @@
   gap: 24px;
   max-width: calc(1366px + 80px);
   margin: 0 auto;
-  padding: 18px 40px;
+  padding: 10px 40px;
   transition: padding $transition-fast;
 
   @include respond-below(xl) {
@@ -28,18 +28,18 @@
   }
 
   @include respond-below(sm) {
-    padding: 12px 16px;
+    padding: 8px 16px;
     gap: 12px;
   }
 }
 
 .stuck .inner {
-  padding-top: 8px;
-  padding-bottom: 8px;
+  padding-top: 6px;
+  padding-bottom: 6px;
 
   @include respond-below(sm) {
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 6px;
+    padding-bottom: 6px;
   }
 }
 

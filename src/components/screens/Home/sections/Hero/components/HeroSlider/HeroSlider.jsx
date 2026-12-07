@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "react-bootstrap/Image";
 import Link from "next/link";
 import styles from "./HeroSlider.module.scss";
 import HeroIcon from "@/components/screens/Home/sections/Hero/components/HeroIcon/HeroIcon";
@@ -16,9 +16,6 @@ export default function HeroSlider({
   onSelect,
   onPauseChange,
 }) {
-  const totalLabel = String(slides.length).padStart(2, "0");
-  const currentLabel = String(activeIndex + 1).padStart(2, "0");
-
   return (
     <div
       className={`${styles.slider} ${hasMoved ? styles.isMoved : ""} ${
@@ -47,9 +44,6 @@ export default function HeroSlider({
                 <Image
                   src={slide.image}
                   alt={slide.alt}
-                  fill
-                  priority={idx === 0}
-                  sizes="100vw"
                   className={styles.img}
                 />
               </div>
@@ -101,11 +95,6 @@ export default function HeroSlider({
       <div className={styles.ui}>
         <div className={styles.wrap}>
           <div className={styles.side}>
-            <div className={styles.count} aria-live="polite">
-              <b>{currentLabel}</b>
-              <span>/</span>
-              <span>{totalLabel}</span>
-            </div>
             <div className={styles.nav}>
               <button
                 type="button"
@@ -124,31 +113,6 @@ export default function HeroSlider({
                 <HeroIcon name="arrowRight" size={18} />
               </button>
             </div>
-          </div>
-
-          <div className={styles.tabs} role="tablist" aria-label="Choose a slide">
-            {slides.map((slide, idx) => {
-              const isActive = idx === activeIndex;
-              return (
-                <button
-                  key={slide.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isActive}
-                  className={`${styles.tab} ${isActive ? styles.tabOn : ""}`}
-                  onClick={() => onSelect(idx)}
-                >
-                  <span className={styles.track} aria-hidden="true">
-                    <span
-                      key={`${slide.id}-${isActive ? activeIndex : "idle"}`}
-                      className={`${styles.fill} ${isActive ? styles.fillRun : ""}`}
-                    />
-                  </span>
-                  <span className={styles.tabNum}>{slide.num}</span>
-                  <span className={styles.tabLabel}>{slide.tabLabel}</span>
-                </button>
-              );
-            })}
           </div>
         </div>
       </div>

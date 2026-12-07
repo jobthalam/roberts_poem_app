@@ -1,20 +1,22 @@
+import { SITE_INFO } from "@/constants/site";
+
 export const FOOTER_BRAND = {
-  name: "Robert’s Poem",
+  name: SITE_INFO.brandName,
   logo: "/images/roberts-poem-logo.png",
-  alt: "Robert’s Poem – Resort by the Beach",
+  alt: SITE_INFO.fullName,
   description:
-    "Robert’s Poem – Resort by the Beach. A boutique beach resort with 33 rooms and villas on the shore of Lagoon Point.",
+    "Robert’s Poem – Resort by the Beach. A boutique beachfront resort with 33 rooms and private villas on the Indian coast.",
 };
 
 export const FOOTER_CONTACT = {
   heading: "Contact",
-  address: "27 Coral Bay Road, Lagoon Point, FL 33040",
-  phone: "+1 (305) 555-0142",
-  phoneHref: "tel:+13055550142",
-  email: "stay@tidewell.example",
-  emailHref: "mailto:stay@tidewell.example",
+  address: SITE_INFO.address,
+  phone: SITE_INFO.phone,
+  phoneHref: SITE_INFO.phoneHref,
+  email: SITE_INFO.email,
+  emailHref: SITE_INFO.emailHref,
   directionsLabel: "Get directions",
-  directionsHref: "https://maps.google.com/?q=27+Coral+Bay+Road,+Lagoon+Point,+FL+33040",
+  directionsHref: SITE_INFO.directionsHref,
 };
 
 export const FOOTER_EXPLORE = {
@@ -41,7 +43,7 @@ export const FOOTER_NEWSLETTER = {
 };
 
 export const FOOTER_BOTTOM = {
-  copyright: "© 2026 Robert’s Poem – Resort by the Beach. All rights reserved.",
+  copyright: SITE_INFO.copyright,
   social: [
     { label: "Instagram", href: "https://instagram.com" },
     { label: "Facebook", href: "https://facebook.com" },

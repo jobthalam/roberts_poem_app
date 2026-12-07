@@ -1,12 +1,7 @@
-"use client";
-
-import { useState } from "react";
 import styles from "./Topbar.module.scss";
 import { TOPBAR_DATA } from "@/constants/header";
 
 export default function Topbar() {
-  const [activeLang, setActiveLang] = useState(TOPBAR_DATA.languages[0]);
-
   return (
     <div className={styles.topbar} aria-label="Hotel contact details">
       <div className={styles.inner}>
@@ -49,27 +44,6 @@ export default function Topbar() {
           <a href={TOPBAR_DATA.emailHref} className={styles.item}>
             {TOPBAR_DATA.email}
           </a>
-
-          <span className={styles.divider} aria-hidden="true">
-            |
-          </span>
-
-          <div className={styles.langs} role="group" aria-label="Language selector">
-            {TOPBAR_DATA.languages.map((lang, idx) => (
-              <span key={lang} className={styles.langWrap}>
-                {idx > 0 && <span className={styles.langSlash}>/</span>}
-                <button
-                  type="button"
-                  onClick={() => setActiveLang(lang)}
-                  className={`${styles.langBtn} ${
-                    activeLang === lang ? styles.langActive : ""
-                  }`}
-                >
-                  {lang}
-                </button>
-              </span>
-            ))}
-          </div>
         </div>
       </div>
     </div>

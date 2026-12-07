@@ -8,11 +8,11 @@
 
 .logoImg {
   display: block;
-  height: 54px;
+  height: 78px;
   width: auto;
   object-fit: contain;
 
   @include respond-below(sm) {
-    height: 44px;
+    height: 58px;
   }
 }
