@@ -112,11 +112,11 @@
 
 .btnAccent {
   background-color: $primary;
-  color: $white;
+  color: $on-primary;
 
   &:hover {
     background-color: $primary-hover;
-    color: $white;
+    color: $on-primary;
   }
 }
 

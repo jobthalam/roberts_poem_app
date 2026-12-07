@@ -1,4 +1,3 @@
-import Image from "react-bootstrap/Image";
 import styles from "./Testimonials.module.scss";
 import {
   TESTIMONIALS_LOGOS,
@@ -24,13 +23,8 @@ export default function Testimonials() {
         <ul className={styles.logos} aria-label="Awards and press">
           {TESTIMONIALS_LOGOS.map((logo) => (
             <li key={logo.id} className={styles.logoItem}>
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                width={logo.width}
-                height={logo.height}
-                className={styles.logoImg}
-              />
+              <span className={styles.logoTitle}>{logo.title}</span>
+              <span className={styles.logoSub}>{logo.subtitle}</span>
             </li>
           ))}
         </ul>

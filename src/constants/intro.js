@@ -1,6 +1,3 @@
-const IMG_BASE =
-  "https://tidewell.jwsuperthemes.com/beach/wp-content/uploads/sites/2/2026/10";
-
 export const INTRO_DATA = {
   eyebrow: "Welcome to Robert’s Poem",
   lead: "A boutique coastal retreat that keeps time with the tide: morning coffee on the deck, a swim before lunch, and dinner where the sand meets lantern light.",
@@ -17,17 +14,17 @@ export const INTRO_DATA = {
   manager: {
     name: "Meera Nair",
     role: "General manager, on site since 2012",
-    avatar: `${IMG_BASE}/tidewell-12b60f21a9df0c9419e3c6e7ed86a636-150x150.jpg`,
+    initials: "MN",
   },
   tallPhoto: {
-    src: `${IMG_BASE}/tidewell-64e4df83a22cae758c93306525cf45f0-1024x765.jpg`,
-    alt: "Timber deck of a beachfront villa at sunrise",
-    caption: "Ocean deck, 06:12 IST",
+    src: "/images/WhatsApp Image 2026-12-07 at 1.03.45 PM.jpeg",
+    alt: "Robert’s Poem – Resort by the Beach along the sunset shoreline",
+    caption: "Beachfront shore, sunset",
   },
   smallPhoto: {
-    src: `${IMG_BASE}/tidewell-522fb47b0eb4e1a367d06dbb5a47528b-1024x572.jpg`,
-    alt: "Linen bed and rattan headboard beside an open door to the sea",
-    caption: "Garden Suite, morning",
+    src: "/images/hero/hero-poolside.webp",
+    alt: "Poolside loungers and umbrellas at Robert’s Poem",
+    caption: "Poolside terrace, dusk",
   },
   badgeText: "Robert’s Poem · Resort by the Beach ·",
   award: {

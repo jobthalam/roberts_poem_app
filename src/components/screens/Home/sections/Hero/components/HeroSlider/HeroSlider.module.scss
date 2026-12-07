@@ -126,14 +126,11 @@
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background:
-    linear-gradient(
-      90deg,
-      rgba(14, 16, 28, 0.72) 0%,
-      rgba(14, 16, 28, 0.38) 48%,
-      rgba(14, 16, 28, 0.06) 76%
-    ),
-    linear-gradient(0deg, rgba(14, 16, 28, 0.72) 0%, transparent 46%);
+  background: linear-gradient(
+    90deg,
+    rgba(14, 16, 28, 0.5),
+    rgba(14, 16, 28, 0)
+  );
 
   @include respond-below(sm) {
     background: linear-gradient(
@@ -263,7 +260,7 @@
   min-height: 56px;
   padding: 0 28px;
   background-color: $primary;
-  color: $white;
+  color: $on-primary;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -273,7 +270,7 @@
 
   &:hover {
     background-color: $primary-hover;
-    color: $white;
+    color: $on-primary;
   }
 }
 
@@ -308,7 +305,9 @@
   height: 56px;
   border: 1px solid rgba(255, 255, 255, 0.65);
   border-radius: 50%;
-  transition: background-color $transition-fast, color $transition-fast;
+  transition:
+    background-color $transition-fast,
+    color $transition-fast;
 
   &::after {
     content: "";
@@ -334,7 +333,9 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   text-decoration: none;
-  transition: color $transition-fast, border-color $transition-fast;
+  transition:
+    color $transition-fast,
+    border-color $transition-fast;
 
   &:hover {
     border-color: $gold-light;
@@ -395,7 +396,10 @@
   background: rgba(14, 16, 28, 0.12);
   color: $white;
   cursor: pointer;
-  transition: border-color $transition-fast, background-color $transition-fast, color $transition-fast;
+  transition:
+    border-color $transition-fast,
+    background-color $transition-fast,
+    color $transition-fast;
 
   &:hover {
     border-color: $white;

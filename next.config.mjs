@@ -6,14 +6,6 @@ const __dirname = path.dirname(__filename);
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "tidewell.jwsuperthemes.com",
-      },
-    ],
-  },
   sassOptions: {
     includePaths: [path.join(__dirname, "src", "styles", "scss")],
     additionalData: `

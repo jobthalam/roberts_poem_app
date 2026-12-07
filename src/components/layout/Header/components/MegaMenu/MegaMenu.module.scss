@@ -193,7 +193,7 @@
 
 .badgeStrong {
   background-color: $primary;
-  color: $white;
+  color: $on-primary;
 }
 
 .cardsGrid {
@@ -237,7 +237,7 @@
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: $primary;
+  color: $primary-ink;
 }
 
 .colList a {

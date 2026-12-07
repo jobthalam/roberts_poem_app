@@ -17,7 +17,7 @@
   border-radius: 50%;
   background-color: $background;
   box-shadow: 0 0 0 1px $border;
-  color: $primary;
+  color: $primary-ink;
 
   @include respond-below(lg) {
     top: -40px;

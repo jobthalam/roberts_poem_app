@@ -37,7 +37,7 @@
   letter-spacing: 0.2em;
   text-transform: uppercase;
   line-height: 1.4;
-  color: $primary;
+  color: $primary-ink;
 }
 
 .eyebrowLine {
@@ -111,17 +111,16 @@
 .avatar {
   display: inline-flex;
   flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
   width: 48px;
   height: 48px;
   border-radius: 50%;
   overflow: hidden;
   background-color: $surface-hover;
-}
-
-.avatarImg {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  color: $foreground;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .personText {
@@ -223,7 +222,7 @@
   align-items: center;
   padding: 24px;
   background-color: $blush-tint;
-  color: $primary;
+  color: $primary-ink;
 
   @include respond-below(sm) {
     flex-direction: column;

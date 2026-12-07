@@ -1,8 +1,5 @@
 import { formatINR } from "@/constants/site";
 
-const IMG_BASE =
-  "https://tidewell.jwsuperthemes.com/beach/wp-content/uploads/sites/2/2026/10";
-
 export const ROOMS_HEADER = {
   eyebrow: "Rooms & Villas",
   title: "Places to rest, each one facing the water",
@@ -28,7 +25,7 @@ export const ROOMS_DATA = [
     priceLabel: `From ${formatINR(22500)} / night`,
     flipCta: "Book this villa",
     photosCount: "7 photos",
-    image: `${IMG_BASE}/tidewell-6f5b157294ec2c5049876895431d27d7-1024x572.jpg`,
+    image: "/images/hero/hero-poolside.webp",
     alt: "Lagoon Pool Villa and plunge pool",
     description:
       "A private plunge pool, an outdoor rain shower and a deck that steps straight toward the sea.",
@@ -52,8 +49,8 @@ export const ROOMS_DATA = [
     priceLabel: `From ${formatINR(12500)} / night`,
     flipCta: "Book this suite",
     photosCount: "5 photos",
-    image: `${IMG_BASE}/tidewell-b32cef8468561218455ab957cd524e6c-1024x572.jpg`,
-    alt: "Four-poster bed facing the garden",
+    image: "/images/WhatsApp Image 2026-12-07 at 1.03.44 PM.jpeg",
+    alt: "Robert’s Poem – Resort by the Beach facade and suites",
     description: "A separate living room and a shaded verandah under the coconut palms.",
     size: "62 m²",
     guests: "3 guests",
@@ -75,8 +72,8 @@ export const ROOMS_DATA = [
     priceLabel: `From ${formatINR(8500)} / night`,
     flipCta: "Book this room",
     photosCount: "5 photos",
-    image: `${IMG_BASE}/tidewell-ac448270fe9805de1712fc43121ecbdc-1024x765.jpg`,
-    alt: "Ocean Deluxe Room with a four-poster bed",
+    image: "/images/hero/hero-beachfront.webp",
+    alt: "Ocean Deluxe Room overlooking the sunset beachfront",
     description: "Floor-to-ceiling glass and a private balcony overlooking the beach path.",
     size: "42 m²",
     guests: "2 guests",
@@ -99,8 +96,8 @@ export const ROOMS_DATA = [
     priceLabel: `From ${formatINR(38000)} / night`,
     flipCta: "Book this villa",
     photosCount: "5 photos",
-    image: `${IMG_BASE}/tidewell-7cee81a4751cdcb76b5c07daa07d6c1b-1024x572.jpg`,
-    alt: "Beach House verandah opening onto the sand",
+    image: "/images/WhatsApp Image 2026-12-07 at 1.03.45 PM.jpeg",
+    alt: "Beach House beside the sunset waves",
     description:
       "Two bedrooms, two bathrooms, and a shaded sit-out opening directly onto the beach.",
     size: "160 m²",
@@ -123,8 +120,8 @@ export const ROOMS_DATA = [
     priceLabel: `From ${formatINR(14500)} / night`,
     flipCta: "Book this suite",
     photosCount: "5 photos",
-    image: `${IMG_BASE}/tidewell-2d44e8ee1614d298fc4a8080f98f5868-1024x765.jpg`,
-    alt: "Family Garden Room with doors to the lawn",
+    image: "/images/hero/hero-facade.webp",
+    alt: "Family Garden Room suites at Robert’s Poem",
     description:
       "A king bed and two singles with a soaking tub, shower, and direct lawn access.",
     size: "55 m²",
@@ -147,8 +144,8 @@ export const ROOMS_DATA = [
     priceLabel: `From ${formatINR(5500)} / night`,
     flipCta: "Book this room",
     photosCount: "5 photos",
-    image: `${IMG_BASE}/tidewell-f5c1b5ce83e39f3c4145b84a1397c95c-1024x765.jpg`,
-    alt: "Courtyard Twin room opening onto a shared courtyard",
+    image: "/images/hero/hero-dining.webp",
+    alt: "Courtyard Twin and oceanfront terrace at sunset",
     description:
       "Two twin beds with a walk-in rain shower and doors opening onto a quiet courtyard.",
     size: "30 m²",

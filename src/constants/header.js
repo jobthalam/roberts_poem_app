@@ -67,7 +67,7 @@ export const NAV_ITEMS = [
       title: "Seasonal guide",
       desc: "What to do this month",
       href: "#experiences",
-      img: "https://tidewell.jwsuperthemes.com/beach/wp-content/uploads/sites/2/2026/10/tidewell-7bc893372cb2186575ffb861f1da4c82-768x1029.jpg",
+      img: "/images/WhatsApp Image 2026-12-07 at 1.03.45 PM.jpeg",
     },
   },
   {

@@ -46,7 +46,7 @@
     padding: 0;
     border: 0;
     background-color: $primary;
-    color: $white;
+    color: $on-primary;
     cursor: pointer;
     transition: background-color $transition-fast;
 
@@ -76,11 +76,11 @@
   }
 
   a {
-    color: $primary;
+    color: $primary-ink;
     text-decoration: none;
 
     &:hover {
-      color: $primary-hover;
+      color: $foreground;
       text-decoration: underline;
     }
   }
@@ -97,5 +97,5 @@
 }
 
 .feedbackError {
-  color: $primary;
+  color: $primary-ink;
 }

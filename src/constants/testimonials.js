@@ -1,6 +1,3 @@
-const IMG_BASE =
-  "https://tidewell.jwsuperthemes.com/beach/wp-content/uploads/sites/2/2026/10";
-
 export const TESTIMONIALS_SCORE = {
   eyebrow: "Guest reviews",
   score: "4.8",
@@ -48,30 +45,22 @@ export const TESTIMONIALS_REVIEWS = [
 export const TESTIMONIALS_LOGOS = [
   {
     id: "slow-stays",
-    alt: "Slow Stays Awards 2025",
-    src: `${IMG_BASE}/tidewell-6149be5c7154a856be511740544bb368-300x88.png`,
-    width: 300,
-    height: 88,
+    title: "Slow Stays Awards",
+    subtitle: "2025 Winner",
   },
   {
     id: "coastline",
-    alt: "Coastline Travel Journal Gold List 2025",
-    src: `${IMG_BASE}/tidewell-2033a42d7b051fd195f567153130b5bc-300x92.png`,
-    width: 300,
-    height: 92,
+    title: "Coastal Stays",
+    subtitle: "Gold List 2025",
   },
   {
     id: "blue-shore",
-    alt: "Blue Shore Eco Label",
-    src: `${IMG_BASE}/tidewell-e699504cb14f0fc2e3fa0a35bfb2f1b0-300x87.png`,
-    width: 300,
-    height: 87,
+    title: "Blue Shore",
+    subtitle: "Eco Label",
   },
   {
     id: "quiet-hotels",
-    alt: "Quiet Hotels Guide 2024",
-    src: `${IMG_BASE}/tidewell-9d93c54ced06eb3245f07b84c1a43b0a-300x81.png`,
-    width: 300,
-    height: 81,
+    title: "Indian Traveller",
+    subtitle: "Quiet Stays 2024",
   },
 ];

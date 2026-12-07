@@ -41,14 +41,8 @@ export default function Intro() {
             </Link>
 
             <div className={styles.person}>
-              <span className={styles.avatar}>
-                <Image
-                  src={INTRO_DATA.manager.avatar}
-                  alt={INTRO_DATA.manager.name}
-                  width={48}
-                  height={48}
-                  className={styles.avatarImg}
-                />
+              <span className={styles.avatar} aria-hidden="true">
+                {INTRO_DATA.manager.initials}
               </span>
               <span className={styles.personText}>
                 <b>{INTRO_DATA.manager.name}</b>
